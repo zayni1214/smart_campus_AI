@@ -1,0 +1,15 @@
+/* print.css - makes pages print clearly. It is loaded last, so its rules win. */
+@page { margin: 14mm; }
+
+@media print {
+  .skip-link, .sidebar, .topbar, .orbs, .toasts, .no-print { display: none !important; }
+  *, *::before, *::after { animation: none !important; transition: none !important;
+    print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  body { background: var(--surface); }
+  main { margin: 0; padding: 0; max-width: none; }
+  .card { box-shadow: none; break-inside: avoid; }
+  .grid-wide { grid-template-columns: minmax(0, 1fr); }
+  .diagram-scroll { overflow: visible; }
+  .diagram-scroll > svg { min-width: 0; }
+  .road.on-path { stroke-dashoffset: 0; }
+}

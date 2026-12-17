@@ -1,0 +1,39 @@
+{
+  "source": "Manual page 6 and docs/Campus Weighted Graph.png (coordinates and weights)",
+  "nodes": {
+    "Main_Gate": {"x": 0, "y": 4},
+    "Parking": {"x": 2, "y": 4},
+    "Admin_Block": {"x": 3, "y": 5},
+    "Student_Services": {"x": 6, "y": 5},
+    "Exam_Hall": {"x": 8, "y": 5},
+    "Seminar_Room": {"x": 10, "y": 4},
+    "Bus_Stop": {"x": 0, "y": 1},
+    "Medical_Center": {"x": 1, "y": 1},
+    "Hostel": {"x": 2, "y": 0},
+    "Cafeteria": {"x": 4, "y": 1},
+    "Library": {"x": 6, "y": 2},
+    "Science_Block": {"x": 7, "y": 1},
+    "AI_Lab": {"x": 9, "y": 2}
+  },
+  "edges": [
+    {"a": "Admin_Block", "b": "Student_Services", "weight": 1},
+    {"a": "Admin_Block", "b": "Exam_Hall", "weight": 2},
+    {"a": "Exam_Hall", "b": "Seminar_Room", "weight": 1},
+    {"a": "Main_Gate", "b": "Admin_Block", "weight": 4},
+    {"a": "Main_Gate", "b": "Parking", "weight": 2},
+    {"a": "Main_Gate", "b": "Bus_Stop", "weight": 1},
+    {"a": "Main_Gate", "b": "Hostel", "weight": 5},
+    {"a": "Parking", "b": "Bus_Stop", "weight": 2},
+    {"a": "Parking", "b": "Science_Block", "weight": 3},
+    {"a": "Student_Services", "b": "Library", "weight": 2},
+    {"a": "Exam_Hall", "b": "Science_Block", "weight": 3},
+    {"a": "Seminar_Room", "b": "Science_Block", "weight": 2},
+    {"a": "Library", "b": "AI_Lab", "weight": 3},
+    {"a": "Library", "b": "Cafeteria", "weight": 2},
+    {"a": "AI_Lab", "b": "Science_Block", "weight": 1},
+    {"a": "Cafeteria", "b": "Science_Block", "weight": 3},
+    {"a": "Cafeteria", "b": "Hostel", "weight": 2},
+    {"a": "Medical_Center", "b": "Bus_Stop", "weight": 2},
+    {"a": "Medical_Center", "b": "Hostel", "weight": 3}
+  ]
+}

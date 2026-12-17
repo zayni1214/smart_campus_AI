@@ -1,0 +1,5 @@
+# Runtime: numpy is used only for the ANN maths, Flask only for the web API.
+numpy>=2.0,<3
+flask>=3.0,<4
+# Tests
+pytest>=8.0

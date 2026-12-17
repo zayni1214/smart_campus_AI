@@ -1,0 +1,88 @@
+/* tokens.css - every color, size and shadow. No other file defines a color. */
+:root {
+  --font: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --radius-card: 16px;
+  --radius-control: 12px;
+  --speed: 200ms;
+  --sidebar: 232px;
+
+  /* Priorities and module colors are the same in both themes. */
+  --urgent: #FF5C7A;
+  --high: #FFA94D;
+  --normal: #4DA3FF;
+  --low: #5FD3A1;
+  --m-input: #FFD966;
+  --m-router: #A9D69B;
+  --m-ann: #F2A0A0;
+  --m-logic: #9CC7F0;
+  --m-csp: #86D19A;
+  --m-search: #7FA6F8;
+  --m-decision: #D9B3CC;
+  --m-final: #FFD34D;
+  --m-reject: #F58FB0;
+
+  /* Ink colors and ordered slot shades (light to dark). */
+  --ink-dark: #0B1020;
+  --ink-light: #FFFFFF;
+  --slot-1: #DDE1FF;
+  --slot-2: #A9B3FF;
+  --slot-3: #7584FF;
+  --slot-4: #3A46B8;
+  --rule-diff: #E5484D;
+  --rule-examiner: #9A5BD0;
+  --rule-supervisor: #E08600;
+  --rule-precedence: #3E7BFA;
+}
+
+/* Light is the default, so it is always used for printing. */
+:root {
+  color-scheme: light;
+  --bg: #F4F6FF;
+  --surface: #FFFFFF;
+  --card: #FFFFFF;
+  --border: #E3E7FA;
+  --control-border: #7C86B5;
+  --text: #1B2150;
+  --muted: #5B6492;
+  --primary: #4F5BD5;
+  --secondary: #0891B2;
+  --gradient: linear-gradient(135deg, #4F5BD5, #0891B2);
+  --on-gradient: #FFFFFF;
+  --scrim: rgba(10, 16, 60, 0.28); /* keeps white text readable on the cyan end */
+  --success: #059669;
+  --warning: #D97706;
+  --danger: #E11D48;
+  --series-1: #4F5BD5;
+  --series-2: #D97706;
+  --grid: #E3E7FA;
+  --shadow: 0 10px 28px rgba(44, 56, 130, 0.10);
+  --orb-opacity: 0.13;
+}
+
+/* Dark colors apply only on a screen. */
+@media screen {
+  [data-theme="dark"] {
+    color-scheme: dark;
+    --bg: #0B1020;
+    --surface: #121936;
+    --card: rgba(255, 255, 255, 0.05);
+    --border: rgba(255, 255, 255, 0.09);
+    --control-border: #66709F;
+    --text: #E8ECFF;
+    --muted: #9AA4CF;
+    --primary: #6C7CFF;
+    --secondary: #22D3EE;
+    --gradient: linear-gradient(135deg, #6C7CFF, #22D3EE);
+    --on-gradient: #0B1020;
+    --scrim: transparent;
+    --success: #34D399;
+    --warning: #FBBF24;
+    --danger: #FB7185;
+    --series-1: #6C7CFF;
+    --series-2: #D98324;
+    --grid: #2A3360;
+    --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    --orb-opacity: 0.20;
+  }
+}

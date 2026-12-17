@@ -1,0 +1,33 @@
+{
+  "slots": [1, 2, 3, 4],
+  "rooms": {
+    "AI_Lab": {"node": "AI_Lab", "capacity": 1, "available_slots": [1, 2, 3, 4]},
+    "Seminar_Room": {"node": "Seminar_Room", "capacity": 1, "available_slots": [1, 2, 3, 4]},
+    "Exam_Hall": {"node": "Exam_Hall", "capacity": 1, "available_slots": [1, 2, 3, 4]},
+    "Admin_Block": {"node": "Admin_Block", "capacity": 1, "available_slots": [1, 2, 3, 4]},
+    "Science_Block": {"node": "Science_Block", "capacity": 1, "available_slots": [1, 2, 3, 4]}
+  },
+  "category_rooms": {
+    "AI_Lab_Support": ["AI_Lab"],
+    "Viva": ["Seminar_Room", "Exam_Hall"],
+    "Access": ["Admin_Block"],
+    "Maintenance": ["Science_Block"]
+  },
+  "seed_bookings": [
+    {"room": "AI_Lab", "slot": 2, "user": "Hina"}
+  ],
+  "viva_problem": {
+    "groups": ["G1", "G2", "G3", "G4", "G5", "G6"],
+    "constraints": [
+      {"type": "not_equal", "a": "G1", "b": "G2", "label": "all different"},
+      {"type": "not_equal", "a": "G1", "b": "G4", "label": "all different"},
+      {"type": "not_equal", "a": "G2", "b": "G4", "label": "all different"},
+      {"type": "not_equal", "a": "G3", "b": "G5", "label": "all different"},
+      {"type": "not_equal", "a": "G3", "b": "G6", "label": "all different"},
+      {"type": "not_equal", "a": "G5", "b": "G6", "label": "all different"},
+      {"type": "not_equal", "a": "G1", "b": "G3", "label": "examiner clash"},
+      {"type": "not_equal", "a": "G2", "b": "G5", "label": "supervisor clash"},
+      {"type": "less_than", "a": "G4", "b": "G3", "label": "precedence"}
+    ]
+  }
+}
